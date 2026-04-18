@@ -1,0 +1,14 @@
+{
+  "name": "devops-platform-app",
+  "version": "1.0.0",
+  "description": "Sample Node.js app for EKS + CI/CD + observability demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/health.test.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "prom-client": "^15.1.3"
+  }
+}
