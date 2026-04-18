@@ -98,36 +98,3 @@ kubectl apply -f k8s/
 kubectl apply -f monitoring/
 ```
 
-## Customization
-
-Before using in a real environment, update:
-
-- Docker registry image names
-- AWS account settings
-- VPC/subnet values
-- Slack/SNS webhook or email config
-- Grafana admin credentials
-- Jenkins credentials IDs
-
-## Suggested GitHub Repo Name
-
-`devops-platform-eks-cicd-observability`
-
-## Suggested Resume Project Entry
-
-**Production-Grade DevOps Platform (AWS, EKS, Jenkins, Prometheus, Grafana)**  
-Built a complete DevOps platform using Terraform, EKS, Docker, Jenkins, and Kubernetes. Implemented automated CI/CD, observability, alerting, HPA-based autoscaling, and zero-downtime deployment patterns.
-
-## Screenshots To Add After Deployment
-
-- Jenkins pipeline success screen
-- Kubernetes pods and services
-- Grafana dashboard
-- Prometheus targets
-- HPA scaling output
-
-## Disclaimer
-
-This repository is designed to be **portfolio-ready and easy to extend**.  
-Terraform values use placeholders to keep it safe and portable. Replace them with your actual infrastructure values before deployment.
-# devops-project
